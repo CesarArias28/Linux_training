@@ -1,3 +1,5 @@
 [user]
 	email = CesarArias28
 	name = CesarArias28
+[credential]
+	helper = store
